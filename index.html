@@ -1,0 +1,1770 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f3ee">
+<title>NAISAHIJAB &mdash; Paris Jepang Premium &amp; Viscose</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style>
+    /* ========== CSS 01 | WARNA TEMA, RESET DAN LAYOUT DASAR ========== */
+    :root {
+      --ink: #2e2428;
+      --rose: #9f6674;
+      --cream: #f8f3ee;
+      --line: #e7deda;
+      --dark: #38262c;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: clip;
+    }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    button,
+    input,
+    select {
+      font: inherit;
+    }
+    button {
+      cursor: pointer;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    :focus-visible {
+      outline: 3px solid #b77b8a;
+      outline-offset: 3px;
+    }
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+    h1,
+    h2,
+    h3 {
+      font-weight: 500;
+    }
+    h1,
+    h2 {
+      font-family: "Playfair Display", Georgia, serif;
+    }
+    img {
+      display: block;
+      max-width: 100%;
+    }
+    #top {
+      position: absolute;
+      top: 0;
+    }
+    .container {
+      max-width: 1300px;
+      margin: auto;
+      padding: 0 34px;
+    }
+    .micro,
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    .eyebrow {
+      letter-spacing: 3px;
+      color: #9b6a73;
+      margin-bottom: 22px;
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      width: fit-content;
+      background: var(--dark);
+      color: #fff;
+      border: 1px solid var(--dark);
+      padding: 17px 22px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.45px;
+      font-weight: 700;
+      transition: 0.25s;
+    }
+    .cta:hover {
+      background: #a36574;
+      border-color: #a36574;
+      transform: translateY(-2px);
+    }
+    .cta.light {
+      background: #fff;
+      color: #422d34;
+      border-color: #fff;
+    }
+    .cta.outline {
+      background: transparent;
+      color: var(--dark);
+      border-color: #a48c92;
+    }
+
+    /* ========== CSS 02 | NAVBAR DAN PENCARIAN ========== */
+    .marquee {
+      background: #362328;
+      color: #fff4ed;
+      white-space: nowrap;
+      text-align: center;
+      padding: 10px 8px;
+      letter-spacing: 1.5px;
+      font-size: 10px;
+      font-weight: 600;
+    }
+    .marquee span {
+      padding: 0 22px;
+      color: #cda4a6;
+    }
+    .nav {
+      background: #fcfaf7;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 70;
+    }
+    .brand img {
+      width: 47px;
+      height: 47px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .brand strong {
+      font-family: Georgia, serif;
+      letter-spacing: 3.8px;
+      font-size: 17px;
+    }
+    .links a {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.35px;
+      font-weight: 700;
+    }
+    .links a:hover {
+      color: var(--rose);
+    }
+    .icon-btn:hover {
+      background: #f2e7e4;
+    }
+    .count {
+      position: absolute;
+      right: -2px;
+      top: -4px;
+      display: grid;
+      place-items: center;
+      min-width: 17px;
+      min-height: 17px;
+      border-radius: 20px;
+      background: var(--rose);
+      color: #fff;
+      font-size: 10px;
+    }
+    .count[hidden] {
+      display: none;
+    }
+    .hamb,
+    .mobile-nav {
+      display: none;
+    }
+    .search-inner svg {
+      flex-shrink: 0;
+    }
+    .search-inner input {
+      flex: 1;
+      min-width: 30px;
+      height: 100%;
+      border: 0;
+      outline: 0;
+      background: transparent;
+      color: var(--ink);
+      font-size: 13px;
+    }
+    .search-inner input::placeholder {
+      color: #a69da0;
+    }
+    .search-inner button {
+      border: 0;
+      border-radius: 2px;
+      background: #f1e5e2;
+      color: #71535a;
+      padding: 11px 18px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .search-hint {
+      font-size: 11px;
+      color: #9a8c8e;
+      white-space: nowrap;
+    }
+    .search-drop {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      max-height: 330px;
+      overflow: auto;
+      padding: 18px 34px;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 15px 25px #24101a17;
+    }
+    .search-drop.show {
+      display: block;
+    }
+    .drop-item {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 12px 0;
+      border: 0;
+      border-bottom: 1px solid var(--line);
+      background: none;
+      text-align: left;
+    }
+    .drop-item:hover {
+      color: var(--rose);
+    }
+    .drop-item small {
+      color: #a28d93;
+    }
+
+    /* ========== CSS 03 | HERO DAN BAGIAN PEMBUKA ========== */
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 6vw 64px max(34px, calc((100vw - 1300px) / 2 + 34px));
+    }
+    .hero h1 {
+      font-size: clamp(50px, 5.2vw, 81px);
+      line-height: 1.09;
+      letter-spacing: -2.4px;
+      margin-bottom: 25px;
+    }
+    .hero p {
+      max-width: 405px;
+      font-size: 13px;
+      color: #725d63;
+      line-height: 2;
+      margin-bottom: 29px;
+    }
+    .hero-visual > img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 32%;
+      filter: saturate(0.87);
+    }
+    .hero-visual:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, #27151a66, transparent 52%);
+    }
+    .hero-index {
+      position: absolute;
+      z-index: 1;
+      bottom: 35px;
+      right: 42px;
+      color: #fff;
+      font:
+        26px/1 Georgia,
+        serif;
+      letter-spacing: 4px;
+    }
+    .hero-side {
+      position: absolute;
+      z-index: 1;
+      right: 24px;
+      top: 35px;
+      color: #fff;
+      writing-mode: vertical-rl;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 10px;
+    }
+    .trust .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      padding-top: 23px;
+      padding-bottom: 23px;
+    }
+    .trust .item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      font-size: 11px;
+      letter-spacing: 0.5px;
+    }
+    .trust .item + .item {
+      border-left: 1px solid #e6dedd;
+    }
+    .trust b {
+      font-weight: 600;
+    }
+
+    /* ========== CSS 04 | SECTION UMUM DAN DUA SAMPUL KOLEKSI ========== */
+    .section-head .eyebrow {
+      margin-bottom: 12px;
+    }
+    .section-head h2 {
+      font-size: clamp(35px, 3.8vw, 53px);
+      letter-spacing: -1.3px;
+      margin-bottom: 12px;
+    }
+    .section-head p {
+      color: #8d7d80;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    .feature-card.feature-second {
+      min-height: 490px;
+      background: #ae9696;
+    }
+    .feature-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 9%;
+      transition: transform 0.65s;
+    }
+    .feature-second img {
+      object-position: center 34%;
+    }
+    .feature-card:hover img {
+      transform: scale(1.035);
+    }
+    .feature-card:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, #1c0e16a1, transparent 57%);
+    }
+    .feature-info h3 {
+      font:
+        500 34px "Playfair Display",
+        serif;
+      margin-bottom: 10px;
+    }
+    .feature-info span {
+      font-size: 11px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+    }
+
+    /* Jeda visual antara dua sampul dan eksplorasi warna */
+    .collection-breathing-space {
+      height: 72px;
+      background: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .collection-breathing-space::after {
+      content: "";
+      width: min(124px, 25vw);
+      height: 1px;
+      background: #d9c8c6;
+    }
+
+    /* ========== JAVASCRIPT 05 | PILIH KOLEKSI DAN WARNA ========== */
+    .color-info {
+      padding: 65px 50px 65px max(34px, calc((100vw - 1300px) / 2 + 34px));
+      background: var(--dark);
+      color: #fff;
+    }
+    .color-info :focus-visible {
+      outline-color: #e6abb9;
+    }
+    .color-info h2 {
+      font-size: clamp(36px, 3.6vw, 50px);
+      line-height: 1.2;
+    }
+    .color-info h2 em {
+      color: #e5b3bf;
+    }
+    .color-info p {
+      max-width: 350px;
+      font-size: 13px;
+      line-height: 2;
+      color: #e7d5d5;
+    }
+    .explorer-tab {
+      border: 1px solid #bda6a9;
+      border-radius: 2px;
+      background: transparent;
+      color: #f7e9e9;
+      padding: 12px 15px;
+      font-size: 11px;
+      letter-spacing: 0.4px;
+      transition: 0.2s;
+    }
+    .explorer-tab.active {
+      background: #fff9f4;
+      color: var(--dark);
+      border-color: #fff9f4;
+      font-weight: 700;
+    }
+    .swatch {
+      padding: 4px;
+      border: 2px solid transparent;
+      border-radius: 50%;
+      background: transparent;
+    }
+    .swatch.active {
+      border-color: #fff;
+    }
+    .swatch i {
+      display: block;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid #0002;
+    }
+    .selection {
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+    .color-info .explorer-hint {
+      margin: 13px 0 22px;
+      font-size: 11px;
+      color: #d9c4ca;
+    }
+    .explorer-view {
+      border: 1px solid #e4cbd0;
+      background: #f7efea;
+      color: var(--dark);
+      padding: 13px 17px;
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+    .color-show img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+    }
+    .shade-badge {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      background: #fffdf9ed;
+      padding: 13px 18px;
+      font-size: 12px;
+      letter-spacing: 1.2px;
+    }
+
+    /* ========== CSS 06 | KATALOG DAN KARTU PRODUK ========== */
+    .tab {
+      border: 1px solid #e6dddd;
+      background: transparent;
+      padding: 11px 18px;
+      font-size: 11px;
+      letter-spacing: 0.8px;
+    }
+    .tab.active,
+    .tab:hover {
+      background: var(--dark);
+      color: #fff;
+      border-color: var(--dark);
+    }
+    .sort {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      font-size: 11px;
+      color: #8f8084;
+    }
+    .sort select {
+      min-width: 145px;
+      border: 1px solid #e6dddd;
+      background: #fff;
+      padding: 9px 12px;
+      color: #47383a;
+    }
+    .collection-divider {
+      grid-column: 1/-1;
+      margin: 12px 0 8px;
+      padding: 24px 0 18px;
+      border-top: 1px solid #e8d7d2;
+      border-bottom: 1px solid #f2e8e4;
+    }
+    .collection-divider.viscose {
+      margin-top: 54px;
+      padding-top: 38px;
+      border-top: 2px solid #c58d9b;
+    }
+    .collection-divider span {
+      color: #a16d7c;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 10px;
+      font-weight: 700;
+    }
+    .collection-divider h3 {
+      font:
+        500 clamp(27px, 3vw, 38px) "Playfair Display",
+        serif;
+      margin: 8px 0 4px;
+    }
+    .collection-divider p {
+      margin: 0;
+      font-size: 12px;
+      color: #8a787d;
+      letter-spacing: 0.3px;
+    }
+    .photo-stack img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 28%;
+      transition:
+        opacity 0.4s,
+        transform 0.6s;
+    }
+    .photo-primary {
+      z-index: 1;
+    }
+    .photo-hover {
+      z-index: 2;
+      opacity: 0;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .prod:hover .photo-primary,
+      .prod:focus-within .photo-primary {
+        opacity: 0;
+        transform: scale(1.035);
+      }
+      .prod:hover .photo-hover,
+      .prod:focus-within .photo-hover {
+        opacity: 1;
+        transform: scale(1.035);
+      }
+    }
+    .prod-tag {
+      position: absolute;
+      z-index: 4;
+      top: 14px;
+      left: 14px;
+      background: #fffdf9e8;
+      padding: 8px 12px;
+      font-size: 9px;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+    }
+    .heart {
+      position: absolute;
+      z-index: 5;
+      right: 12px;
+      top: 12px;
+      display: grid;
+      place-items: center;
+      width: 35px;
+      height: 35px;
+      border: 0;
+      border-radius: 50%;
+      background: #fffdf9ed;
+      font-size: 19px;
+      color: #71525b;
+    }
+    .heart.is-active {
+      color: #b63e68;
+    }
+    .prod-actions {
+      position: absolute;
+      z-index: 6;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      display: flex;
+      gap: 7px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(14px);
+      transition:
+        opacity 0.25s,
+        transform 0.25s,
+        visibility 0.25s;
+    }
+    .prod:hover .prod-actions,
+    .prod:focus-within .prod-actions {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: none;
+    }
+    @media (hover: none), (pointer: coarse) {
+      .prod-actions {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: none;
+      }
+    }
+    .prod-actions button {
+      flex: 1;
+      min-width: 0;
+      border: 0;
+      background: #fff;
+      padding: 12px 10px;
+      text-transform: uppercase;
+      font-size: 10px;
+      letter-spacing: 1px;
+      font-weight: 700;
+      box-shadow: 0 3px 16px #21151b29;
+    }
+    .prod-actions button:last-child {
+      background: var(--dark);
+      color: #fff;
+    }
+    .prod-body h3 {
+      font:
+        500 19px "Playfair Display",
+        serif;
+      margin: 7px 0;
+    }
+    .prod-body .hint {
+      font-size: 11px;
+      color: #8a787e;
+    }
+    .price {
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .dot {
+      display: block;
+      width: 15px;
+      height: 15px;
+      border: 1px solid #0002;
+      border-radius: 50%;
+    }
+    .empty {
+      display: none;
+      text-align: center;
+      padding: 40px 10px;
+      color: #7d6a70;
+      border: 1px dashed #cbb7b9;
+    }
+    .note {
+      margin-top: 20px;
+      color: #96868b;
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    /* ========== CSS 07 | TENTANG, LOOKBOOK, CTA, FOOTER ========== */
+    .story-photos img {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+    }
+    .story-photos img:nth-child(2) {
+      height: 360px;
+    }
+    .story-copy h2 {
+      font-size: clamp(38px, 4.4vw, 60px);
+      line-height: 1.17;
+    }
+    .story-copy p {
+      color: #786d6f;
+      font-size: 13px;
+      line-height: 2;
+    }
+    .story-copy .micro {
+      color: #a16b7b;
+    }
+    .featured-look .look-img {
+      height: 460px;
+    }
+    .look-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s;
+    }
+    .look-img:hover img {
+      transform: scale(1.05);
+    }
+    .look-style-copy {
+      padding: 23px 9px 8px;
+    }
+    .look-style-copy span {
+      color: #a06c7c;
+      font-size: 10px;
+      letter-spacing: 1.7px;
+      font-weight: 700;
+    }
+    .look-style-copy h3 {
+      font:
+        500 clamp(21px, 2vw, 29px)/1.18 "Playfair Display",
+        serif;
+      margin: 10px 0 7px;
+    }
+    .look-style-copy p {
+      color: #84757a;
+      font-size: 12px;
+      margin: 0 0 19px;
+    }
+    .look-style-copy button {
+      border: 0;
+      border-bottom: 1px solid #b28a96;
+      background: transparent;
+      padding: 0 0 6px;
+      font-size: 11px;
+      letter-spacing: 1.1px;
+      color: var(--dark);
+    }
+    .look-style-copy button:hover {
+      color: #a16b7b;
+    }
+    .final-cta h2 {
+      font-size: clamp(38px, 5vw, 65px);
+      margin: 16px 0;
+    }
+    .final-cta p {
+      max-width: 460px;
+      margin: 0 auto 27px;
+      color: #dcc9cf;
+      font-size: 13px;
+      line-height: 2;
+    }
+    .footer .brand strong,
+    .footer h4 {
+      color: #fff;
+    }
+    .footer p {
+      max-width: 310px;
+      font-size: 12px;
+      line-height: 1.9;
+    }
+    .footer h4 {
+      font-size: 12px;
+      letter-spacing: 1.7px;
+      text-transform: uppercase;
+    }
+    .footer a {
+      display: block;
+      font-size: 12px;
+      margin: 12px 0;
+    }
+    .footer a:hover {
+      color: #fff;
+    }
+    .backtop {
+      position: fixed;
+      z-index: 55;
+      right: 22px;
+      bottom: 23px;
+      display: none;
+      width: 43px;
+      height: 43px;
+      border: 0;
+      border-radius: 50%;
+      background: #3c2b31;
+      color: #fff;
+      font-size: 22px;
+    }
+    .backtop.visible {
+      display: block;
+    }
+
+    /* ========== CSS 08 | MODAL QUICK VIEW DAN GALERI ========== */
+    .modal.open {
+      display: flex;
+    }
+    .modal-close {
+      position: absolute;
+      z-index: 1;
+      right: 12px;
+      top: 12px;
+      width: 38px;
+      height: 38px;
+      border: 0;
+      background: #fff;
+      font-size: 22px;
+    }
+    .detail-main-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .detail-photo-counter {
+      position: absolute;
+      left: 17px;
+      top: 17px;
+      padding: 8px 12px;
+      background: #fffcf5e8;
+      color: #3d2e34;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+    }
+    .detail-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      display: grid;
+      place-items: center;
+      width: 41px;
+      height: 41px;
+      padding: 0;
+      border: 1px solid #e9dbdb;
+      border-radius: 50%;
+      background: #fffefaeb;
+      color: #3c2931;
+      font-size: 20px;
+      box-shadow: 0 4px 15px #2d1b2112;
+      transition: 0.2s;
+    }
+    .detail-arrow:hover {
+      background: #f1dce2;
+      transform: translateY(-50%) scale(1.05);
+    }
+    .detail-arrow-left {
+      left: 13px;
+    }
+    .detail-arrow-right {
+      right: 13px;
+    }
+    .detail-gallery-eyebrow {
+      letter-spacing: 1.6px;
+      font-size: 9px;
+      color: #ad7f88;
+      font-weight: 700;
+    }
+    .detail-gallery-label {
+      font-size: 12px;
+      color: #49383d;
+    }
+    .detail-thumbs button {
+      width: 52px;
+      height: 64px;
+      padding: 2px;
+      overflow: hidden;
+      border: 2px solid transparent;
+      border-radius: 3px;
+      background: #fff;
+      opacity: 0.68;
+      transition: 0.2s;
+    }
+    .detail-thumbs button.active {
+      border-color: #905d6e;
+      opacity: 1;
+    }
+    .detail-thumbs button:hover {
+      opacity: 1;
+    }
+    .detail-thumbs img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .modal-details h2 {
+      font-size: 39px;
+      line-height: 1.2;
+    }
+    .modal-details p {
+      font-size: 13px;
+      line-height: 1.9;
+      color: #776a6f;
+    }
+
+    /* ===== 9. ANIMASI SCROLL ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition:
+        opacity 0.6s,
+        transform 0.6s;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ===== 10. RESPONSIVE ===== */
+    @media (max-width: 1050px) {
+      .links {
+        gap: 17px;
+      }
+      .links a {
+        font-size: 10px;
+      }
+      .hero,
+      .hero-visual {
+        min-height: 550px;
+      }
+      .hero h1 {
+        font-size: 54px;
+      }
+      .story-layout {
+        gap: 30px;
+      }
+      .prod-img {
+        height: 320px;
+      }
+    }
+    @media (max-width: 760px) {
+      .container {
+        padding: 0 19px;
+      }
+      .marquee {
+        font-size: 9px;
+      }
+      .nav-inner {
+        height: 65px;
+      }
+      .brand img {
+        width: 38px;
+        height: 38px;
+      }
+      .brand strong {
+        font-size: 13px;
+        letter-spacing: 2px;
+      }
+      .links,
+      .search-hint {
+        display: none;
+      }
+      .hamb {
+        display: grid;
+      }
+      .mobile-nav.open {
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+        border-top: 1px solid var(--line);
+        padding: 10px 19px;
+      }
+      .mobile-nav a {
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 12px;
+        letter-spacing: 1px;
+      }
+      .search-inner {
+        height: 59px;
+        gap: 10px;
+      }
+      .search-inner input {
+        font-size: 12px;
+      }
+      .search-inner button {
+        padding: 10px 12px;
+      }
+      .search-drop {
+        padding: 15px 18px;
+      }
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .hero-copy {
+        order: 2;
+        padding: 52px 24px 54px;
+      }
+      .hero h1 {
+        font-size: 51px;
+      }
+      .hero-visual {
+        order: 1;
+        min-height: 420px;
+      }
+      .hero-visual > img {
+        object-position: center 30%;
+      }
+      .hero-index {
+        bottom: 20px;
+        right: 19px;
+      }
+      .hero-side {
+        top: 20px;
+        right: 12px;
+      }
+      .hero-actions .cta {
+        padding: 15px;
+      }
+      .trust .container {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-top: 19px;
+        padding-bottom: 19px;
+      }
+      .trust .item {
+        justify-content: flex-start;
+      }
+      .trust .item + .item {
+        border-left: 0;
+      }
+      .section {
+        padding: 68px 0;
+      }
+      .section-head {
+        margin-bottom: 31px;
+      }
+      .editorial-grid,
+      .color-wrap,
+      .story-layout,
+      .lookbook-grid {
+        grid-template-columns: 1fr;
+      }
+      .feature-card,
+      .feature-card.feature-second {
+        min-height: 440px;
+      }
+      .collection-breathing-space {
+        height: 44px;
+      }
+      .color-info {
+        padding: 48px 23px;
+      }
+      .explorer-collections {
+        gap: 7px;
+      }
+      .explorer-tab {
+        font-size: 10px;
+        padding: 11px;
+      }
+      .color-show {
+        min-height: 390px;
+      }
+      .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .prod-img {
+        height: 270px;
+      }
+      .prod-body {
+        padding: 12px;
+      }
+      .prod-body h3 {
+        font-size: 17px;
+      }
+      .prod-actions button {
+        font-size: 9px;
+        padding: 10px 5px;
+      }
+      .prod-tag {
+        font-size: 8px;
+        padding: 7px;
+      }
+      .story-photos {
+        order: 2;
+      }
+      .story-copy {
+        order: 1;
+      }
+      .story-photos img {
+        height: 280px;
+      }
+      .story-photos img:nth-child(2) {
+        height: 230px;
+      }
+      .lookbook-grid {
+        gap: 30px;
+      }
+      .look-img,
+      .featured-look .look-img {
+        height: 420px;
+      }
+      .look-style-copy {
+        padding: 17px 6px 0;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .footer-grid > div:first-child {
+        grid-column: span 2;
+      }
+      .modal-panel {
+        display: block;
+        max-height: 92vh;
+      }
+      .detail-gallery-stage {
+        height: min(50vh, 400px);
+      }
+      .detail-gallery-bottom {
+        padding: 12px 14px;
+      }
+      .detail-thumbs button {
+        width: 45px;
+        height: 55px;
+      }
+      .modal-details {
+        padding: 25px;
+      }
+      .modal-details h2 {
+        font-size: 31px;
+      }
+    }
+    @media (max-width: 400px) {
+      .hero h1 {
+        font-size: 43px;
+      }
+      .nav-actions {
+        gap: 5px;
+      }
+      .brand strong {
+        font-size: 11px;
+      }
+      .prod-img {
+        height: 230px;
+      }
+      .prod-body h3 {
+        font-size: 15px;
+      }
+      .prod-meta {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .cta {
+        font-size: 10px;
+      }
+      .feature-info h3 {
+        font-size: 28px;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+      * {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+<div id="top"></div>
+
+<!-- NAVBAR: class Tailwind mengatur flex, gap, tinggi, dan responsivitas didukung CSS khusus -->
+<!-- ========== HTML 01 | NAVBAR, MENU NAVIGASI, TOMBOL PENCARIAN & FAVORIT ========== -->
+<div class="marquee">CURATED WITH CARE <span>✧</span> ELEGANCE FOR EVERY DAY <span>✧</span> DISCOVER YOUR FAVORITE SHADE</div>
+<header class="nav">
+  <div class="container nav-inner flex h-[77px] items-center justify-between gap-6">
+    <a class="brand flex items-center gap-[10px]" href="#top"><img src="images/logo-naisahijab.jpg" alt="Logo resmi Naisahijab"><strong>NAISAHIJAB</strong></a>
+    <nav class="links flex items-center gap-[31px]" aria-label="Navigasi utama">
+      <a href="#top">Beranda</a><a href="#koleksi">Koleksi</a><a href="#warna">Warna</a><a href="#cerita">Tentang</a><a href="#lookbook">Lookbook</a>
+    </nav>
+    <div class="nav-actions flex items-center gap-[9px]">
+      <button class="
+            icon-btn relative grid h-[39px] w-[39px] place-items-center rounded-full border
+            border-[#e9deda] bg-transparent text-[var(--ink)]
+          " id="searchJump" aria-label="Fokus ke pencarian">&telrec;</button>
+      <button class="
+            icon-btn relative grid h-[39px] w-[39px] place-items-center rounded-full border
+            border-[#e9deda] bg-transparent text-[var(--ink)]
+          " id="favoriteJump" aria-label="Lihat favorit">♡<span class="count" id="favCount" hidden>0</span></button>
+      <button class="
+            icon-btn hamb relative grid h-[39px] w-[39px] place-items-center rounded-full border
+            border-[#e9deda] bg-transparent text-[var(--ink)]
+          " id="hamb" aria-expanded="false" aria-label="Buka menu">☰</button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#top">Beranda</a><a href="#koleksi">Koleksi</a><a href="#warna">Pilihan Warna</a><a href="#cerita">Tentang Kami</a><a href="#lookbook">Lookbook</a><a href="#shop">Belanja</a>
+  </div>
+</header>
+
+<!-- ========== HTML 02 | SEARCH BAR / KOLOM PENCARIAN ========== -->
+<section class="search-strip relative z-[30] border-b border-[var(--line)] bg-white" aria-label="Pencarian katalog">
+  <div class="container search-inner flex h-[65px] items-center gap-4">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8a6a74" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+    <input id="siteSearch" type="search" autocomplete="off" aria-label="Cari produk hijab" placeholder="Cari hijab, koleksi, atau warna favoritmu...">
+    <span class="search-hint">Coba: pink, navy, viscose</span>
+    <button id="searchBtn">CARI &nearrow;</button>
+  </div>
+  <div class="search-drop" id="searchDrop" role="status" aria-live="polite"></div>
+</section>
+
+<main>
+  <!-- ========== HTML 03 | HERO / PEMBUKA HALAMAN ========== -->
+  <section class="hero grid min-h-[655px] grid-cols-[44%_56%] overflow-hidden bg-[#efe5df]">
+    <div class="hero-copy">
+      <div class="eyebrow">NAISAHIJAB / The everyday edit</div>
+      <h1>Your style.<br><em>Your shade.</em><br>Your story.</h1>
+      <p>Temukan hijab yang terasa seperti dirimu. Siluet sederhana, warna yang bercerita, dan sentuhan elegan untuk setiap momen.</p>
+      <div class="hero-actions flex flex-wrap gap-[14px]">
+        <a class="cta" href="#koleksi">Jelajahi koleksi <span>&nearrow;</span></a>
+        <a class="cta outline" href="#lookbook">Lihat lookbook &nearrow;</a>
+      </div>
+      <div style="margin-top:44px;font-size:10px;letter-spacing:2px;color:#8d7780">✧ &nbsp; PREMIUM PARIS JEPANG &nbsp; / &nbsp; VISCOSE</div>
+    </div>
+    <div class="hero-visual relative min-h-[655px] bg-[#3b2428]">
+      <img src="images/paris-soft-pink-utama.jpg" alt="Model mengenakan hijab Segi Empat Paris Jepang Premium warna soft pink">
+      <div class="hero-side">THE NAISA EDIT &middot; 2026</div>
+      <div class="hero-index">PARIS JEPANG</div>
+    </div>
+  </section>
+
+  <div class="trust border-b border-[var(--line)] bg-white"><div class="container">
+    <div class="item">✦ <b>2 KOLEKSI PILIHAN</b></div>
+    <div class="item">♡ <b>WARNA UNTUK BERBAGAI GAYA</b></div>
+    <div class="item">&nearrow; <b>TEMUKAN KAMI DI TIKTOK</b></div>
+  </div></div>
+
+  <!-- SAMPUL KOLEKSI -->
+  <section class="section container py-[100px]" id="featured">
+    <div class="section-head reveal mb-[47px] text-center">
+      <div class="eyebrow">THE COLLECTION</div>
+      <h2>Made for your moments</h2>
+      <p>Dua karakter, satu cara berekspresi. Temukan koleksi yang paling cocok dengan gayamu.</p>
+    </div>
+    <div class="editorial-grid grid grid-cols-[1.12fr_0.88fr] gap-[19px]">
+      <a class="feature-card reveal relative min-h-[clamp(540px,44vw,670px)] overflow-hidden bg-[#ded1c9]" href="#koleksi" data-collection-filter="paris" aria-label="Lihat koleksi Paris Jepang">
+        <img src="images/paris-navy-utama.jpg" alt="Model hijab Paris Jepang warna navy">
+        <div class="feature-info absolute z-[1] right-[30px] bottom-8 left-[34px] text-white"><span>THE CLASSIC EDIT &middot; 01</span><h3>Paris Jepang Premium</h3><span>Explore collection &nbsp; &nearrow;</span></div>
+      </a>
+      <a class="feature-card feature-second reveal relative min-h-[clamp(540px,44vw,670px)] overflow-hidden bg-[#ded1c9]" href="#koleksi" data-collection-filter="viscose" aria-label="Lihat koleksi Viscose">
+        <img src="images/viscose-pink-hover.jpg" alt="Model memakai hijab Viscose Pink dengan kain yang menjuntai anggun" loading="lazy">
+        <div class="feature-info absolute z-[1] right-[30px] bottom-8 left-[34px] text-white"><span>THE SOFT EDIT &middot; 02</span><h3>Viscose Collection</h3><span>Explore collection &nearrow;</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== HTML 05 | PEMISAH: JARAK ANTARA SAMPUL & WARNA ========== -->
+  <div class="collection-breathing-space" aria-hidden="true"></div>
+  <!-- ========== HTML 06 | EXPLORE THE COLORS / PEMILIHAN WARNA ========== -->
+  <!-- EXPLORE THE COLORS -->
+  <section class="color-section bg-[#efe7e1]" id="warna">
+    <div class="color-wrap grid min-h-[430px] grid-cols-[42%_58%]">
+      <div class="color-info">
+        <div class="eyebrow" style="color:#e2b7c0">EXPLORE THE COLORS</div>
+        <h2>Every shade.<br><em>Every story.</em></h2>
+        <p>Pilih koleksi, lalu temukan warna dan inspirasi gaya yang paling menggambarkan dirimu. Foto di sini berbeda dari tampilan utama katalog.</p>
+        <div class="explorer-collections mt-[23px] mb-[10px] flex flex-wrap gap-2" role="group" aria-label="Pilih jenis koleksi untuk eksplorasi warna">
+          <button class="explorer-tab active" data-explorer="paris" aria-pressed="true">Paris Jepang Premium</button>
+          <button class="explorer-tab" data-explorer="viscose" aria-pressed="false">Viscose Collection</button>
+        </div>
+        <div class="color-choices my-[25px] flex flex-wrap gap-[11px]" id="colorButtons" aria-label="Pilihan warna hijab"></div>
+        <div class="selection">YOUR SHADE: <b id="colorName"></b></div>
+        <p class="explorer-hint" id="explorerHint"></p>
+        <button class="explorer-view" id="explorerView" type="button">LIHAT DETAIL WARNA INI &nearr;</button>
+      </div>
+      <div class="color-show relative min-h-[430px] overflow-hidden bg-[#e9d9d6]">
+        <img id="colorImage" src="images/paris-navy-detail-2.jpg" alt="Model hijab Paris Jepang warna Navy">
+        <div class="shade-badge"><span id="colorCollectionLabel">PARIS JEPANG</span> / <b id="colorLabel">NAVY</b></div>
+      </div>
+    </div>
+  </section>
+  <!-- ========== HTML 07A | KATALOG UTAMA ========== -->
+  <!-- KATALOG: grid dan jarak memakai Tailwind; kartu dibuat dinamis oleh JavaScript -->
+<!-- ========== HTML 07 | KATALOG: FILTER, URUTKAN, KARTU PRODUK ========== -->
+  <section class="section section-catalog py-[100px] border-t border-[#eee6e0] bg-white" id="koleksi">
+    <div class="container">
+      <div class="section-head reveal mb-[47px] text-center">
+        <div class="eyebrow">DISCOVER &amp; FIND</div>
+        <h2>Find your perfect hijab</h2>
+        <p>Jelajahi 8 warna Paris Jepang Premium dan 10 warna Viscose. Pilih koleksi, lihat foto asli tiap warna, lalu temukan favoritmu.</p>
+      </div>
+      <div class="catalog-tools mb-7 flex flex-wrap items-center justify-between gap-[18px]">
+        <div class="tabs flex flex-wrap gap-[5px]" role="group" aria-label="Filter kategori">
+          <button class="tab active" data-filter="all">Semua koleksi</button>
+          <button class="tab" data-filter="paris">Paris Jepang</button>
+          <button class="tab" data-filter="viscose">Viscose</button>
+          <button class="tab" data-filter="fav">♡ Favorit</button>
+        </div>
+        <label class="sort">URUTKAN
+          <select id="sortBy" aria-label="Urutan produk">
+            <option value="default">Pilihan Naisahijab</option>
+            <option value="name">Nama A&ndash;Z</option>
+            <option value="color">Warna A&ndash;Z</option>
+          </select>
+        </label>
+      </div>
+      <div class="product-grid grid grid-cols-3 gap-6" id="productGrid" aria-live="polite"></div>
+      <div class="empty" id="emptyMsg">Belum ada koleksi yang sesuai. Coba kata kunci atau filter lainnya.
+        <button class="cta outline" onclick="resetCatalog()" style="display:flex;margin:20px auto 0">Reset pencarian</button>
+      </div>
+      <p class="note">Harga referensi Rp50.000/pcs berdasarkan informasi pemilik usaha. Ketersediaan warna dan promo dapat berubah; konfirmasi melalui akun TikTok Naisahijab.</p>
+    </div>
+  </section>
+
+  <!-- TENTANG KAMI -->
+  <section class="section story py-[100px] bg-white" id="cerita">
+    <div class="container story-layout grid grid-cols-2 items-center gap-[75px]">
+      <div class="story-photos reveal grid grid-cols-2 items-end gap-[15px]">
+        <img src="images/paris-ivory-utama.jpg" alt="Model hijab Paris Jepang warna ivory" loading="lazy">
+        <img src="images/viscose-maroon-hover.jpg" alt="Model hijab Viscose warna Maroon" loading="lazy">
+      </div>
+      <div class="story-copy reveal">
+        <div class="micro">OUR STORY / NAISAHIJAB</div>
+        <h2>Elegance feels<br>like <em>you.</em></h2>
+        <p>Naisahijab merupakan UMKM fashion muslimah yang menghadirkan pilihan Hijab Segi Empat Paris Jepang Premium dan Hijab Viscose. Melalui koleksi dan variasi warna, Naisahijab ingin memudahkan kamu menemukan hijab yang sesuai gaya sehari-hari.</p>
+        <p>Website ini menjadi ruang untuk mengenal koleksi dengan lebih dekat. Untuk pilihan dan harga terkini, lanjutkan ke akun Naisahijab di TikTok.</p>
+        <a class="cta" href="https://www.tiktok.com/@naisahijab" target="_blank" rel="noopener noreferrer">Kunjungi TikTok Naisahijab &nearrow;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOOKBOOK -->
+  <section class="section lookbook py-[100px] bg-[#f5eee8]" id="lookbook">
+    <div class="container">
+      <div class="section-head reveal mb-[47px] text-center">
+        <div class="eyebrow">THE NAISA EDIT / STYLE JOURNAL</div>
+        <h2>Every Shade, Your Story.</h2>
+        <p>Tiga inspirasi gaya dari dua koleksi. Temukan karakter warna, lalu lihat detail hijab yang dikenakan.</p>
+      </div>
+      <div class="lookbook-grid reveal grid grid-cols-[1fr_1.15fr_1fr] items-start gap-[18px]">
+        <article class="look-style min-w-0">
+          <div class="look-img h-[405px] overflow-hidden"><img src="images/paris-sage-detail-2.jpg" alt="Gaya Everyday Elegance dengan hijab Paris Jepang warna Sage" loading="lazy"></div>
+          <div class="look-style-copy"><span>01 / THE CLASSIC EDIT</span><h3>Everyday Elegance</h3><p>Paris Jepang Premium · Sage</p><button type="button" data-detail="paris-sage">LIHAT PRODUK &nearr;</button></div>
+        </article>
+        <article class="look-style featured-look min-w-0">
+          <div class="look-img h-[405px] overflow-hidden"><img src="images/viscose-peach-detail.jpg" alt="Inspirasi Soft and Feminine dengan hijab Viscose Peach" loading="lazy"></div>
+          <div class="look-style-copy"><span>02 / THE SOFT EDIT</span><h3>Soft &amp; Feminine</h3><p>Hijab Viscose · Peach</p><button type="button" data-detail="viscose-peach">LIHAT PRODUK &nearr;</button></div>
+        </article>
+        <article class="look-style min-w-0">
+          <div class="look-img h-[405px] overflow-hidden"><img src="images/viscose-maroon-hover.jpg" alt="Inspirasi Bold and Timeless dengan hijab Viscose Maroon" loading="lazy"></div>
+          <div class="look-style-copy"><span>03 / THE SOFT EDIT</span><h3>Bold &amp; Timeless</h3><p>Hijab Viscose · Maroon</p><button type="button" data-detail="viscose-maroon">LIHAT PRODUK &nearr;</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AJAKAN BELANJA -->
+  <section class="final-cta bg-[#3b262e] px-5 py-[83px] text-center text-white" id="shop">
+    <div class="eyebrow" style="color:#e1b3bd">FIND YOUR EVERYDAY FAVORITE</div>
+    <h2>Ready to find<br>your shade?</h2>
+    <p>Lihat pilihan varian yang tersedia, promo terbaru, dan informasi pemesanan langsung di toko resmi Naisahijab.</p>
+    <a class="cta light" href="https://www.tiktok.com/@naisahijab" target="_blank" rel="noopener noreferrer">Kunjungi TikTok Naisahijab &nearrow;</a>
+    <div style="margin-top:18px;font-size:11px;letter-spacing:1.3px;color:#d1b9c0">@naisahijab</div>
+  </section>
+</main>
+
+<!-- ========== HTML 10 | FOOTER / BAGIAN BAWAH WEBSITE ========== -->
+<footer class="footer bg-[#24191e] pt-[60px] pb-6 text-[#b8a7ac]">
+  <div class="container">
+    <div class="footer-grid grid grid-cols-[2fr_1fr_1fr] gap-10">
+      <div>
+        <div class="brand flex items-center gap-[10px]"><img src="images/logo-naisahijab.jpg" alt="Logo Naisahijab"><strong>NAISAHIJAB</strong></div>
+        <p>Curated hijab for everyday elegance. Temukan warna dan koleksi favoritmu, lalu berbelanja melalui TikTok Shop.</p>
+      </div>
+      <div><h4>Explore</h4><a href="#koleksi">Koleksi</a><a href="#warna">Pilihan Warna</a><a href="#cerita">Tentang</a><a href="#lookbook">Lookbook</a></div>
+      <div><h4>Connect</h4><a href="https://www.tiktok.com/@naisahijab" target="_blank" rel="noopener noreferrer">TikTok @naisahijab &nearrow;</a><a href="#top">Kembali ke atas &uarr;</a></div>
+    </div>
+    <div class="copyright mt-[45px] flex flex-wrap justify-between gap-[15px] border-t border-[#ffffff1b] pt-[22px] text-[11px]"><span>&copy; 2026 NAISAHIJAB. Landing page concept.</span><span>Crafted with care &middot; Indonesia</span></div>
+  </div>
+</footer>
+<button class="backtop" id="backtop" aria-label="Kembali ke atas">&uarr;</button>
+
+<!-- QUICK VIEW: modal galeri, thumbnail, dan tombol panah dikendalikan JavaScript -->
+<!-- ========== HTML 11 | STRUKTUR MODAL QUICK VIEW ========== -->
+<div class="modal fixed inset-0 z-[100] hidden items-center justify-center bg-[#1b111bc9] p-[22px]" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="
+            modal-panel relative grid max-h-[90vh] w-full max-w-[1000px]
+            grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] overflow-auto rounded-[7px] bg-[#fffcf9]
+            shadow-[0_25px_80px_#170c16a6]
+          ">
+    <button class="modal-close" id="modalClose" aria-label="Tutup detail">&times;</button>
+    <div class="modal-img flex min-w-0 flex-col overflow-hidden bg-[#f4eeea]" id="modalImage"></div>
+    <div class="modal-details px-[35px] py-[46px]">
+      <div class="eyebrow" id="modalCat"></div>
+      <h2 id="modalTitle"></h2>
+      <div class="price" style="font-size:18px;margin-bottom:15px">Rp50.000 <small style="color:#9f8b92;font-weight:400;font-size:11px">/ pcs &middot; harga referensi</small></div>
+      <p id="modalDesc"></p>
+      <div style="font-size:11px;font-weight:700;letter-spacing:1px;margin-bottom:8px">WARNA PRODUK</div>
+      <div id="modalShade" style="font-size:13px;color:#8c7980;margin-bottom:20px"></div>
+      <a class="cta" href="https://www.tiktok.com/@naisahijab" target="_blank" rel="noopener noreferrer">Buka Profil TikTok &nearrow;</a>
+      <p style="font-size:11px;margin-top:20px">Informasi harga dan stok final silakan konfirmasi melalui akun TikTok Naisahijab.</p>
+    </div>
+  </div>
+</div>
+  <!-- ========== JAVASCRIPT | DATA PRODUK DAN FITUR INTERAKTIF ========== -->
+<script>
+    /* ===== 1. DATA: dua koleksi, tiap warna = [id, nama, hex] =====
+       Untuk menambah warna, cukup tambah satu baris di array `warna`
+       dan pastikan nama file foto sesuai pola di `foto`. */
+    const TIKTOK = "https://www.tiktok.com/@naisahijab";
+    const $ = (s) => document.querySelector(s),
+      $$ = (s) => document.querySelectorAll(s);
+
+    const K = {
+      paris: {
+        nama: "Paris Jepang Premium",
+        judul: "Paris Jepang Premium",
+        tag: "PARIS JEPANG PREMIUM",
+        pendek: "PARIS JEPANG",
+        hint: "Paris Jepang Premium",
+        edit: "The Classic Edit",
+        no: "01",
+        deskripsi: (w) =>
+          `Hijab Segi Empat Paris Jepang Premium warna ${w}. Lihat foto detail warna ini dari beberapa sudut.`,
+        foto: (id) => ["detail-1", "utama", "detail-2"].map((n) => `images/paris-${id}-${n}.jpg`),
+        warna: [
+          ["navy", "Navy", "#223554"],
+          ["baby-blue", "Baby Blue", "#a8c4e6"],
+          ["soft-pink", "Soft Pink", "#f0c0cc"],
+          ["black", "Black", "#252525"],
+          ["sage", "Sage", "#a5a895"],
+          ["abu", "Abu", "#b8b8b8"],
+          ["ivory", "Ivory", "#f1e9db"],
+          ["white", "White", "#ffffff"],
+        ],
+      },
+      viscose: {
+        nama: "Hijab Viscose",
+        judul: "Viscose Collection",
+        tag: "VISCOSE",
+        pendek: "VISCOSE",
+        hint: "Viscose",
+        edit: "The Soft Edit",
+        no: "02",
+        deskripsi: (w) =>
+          `Hijab Viscose warna ${w}. Jelajahi foto detail saat dikenakan dan jatuhnya bahan.`,
+        foto: (id) => ["utama", "hover", "detail"].map((n) => `images/viscose-${id}-${n}.jpg`),
+        warna: [
+          ["hitam", "Hitam", "#242021"],
+          ["abu-muda", "Abu Muda", "#c3c4c9"],
+          ["steel-blue", "Steel Blue", "#798bb5"],
+          ["coklat-tua", "Coklat Tua", "#583a39"],
+          ["navy", "Navy", "#1b3054"],
+          ["ice-blue", "Ice Blue", "#d5e4ee"],
+          ["pink", "Pink", "#ecd6d7"],
+          ["peach", "Peach", "#c6a4b5"],
+          ["maroon", "Maroon", "#9f243a"],
+          ["ivory", "Ivory", "#f1eddf"],
+        ],
+      },
+    };
+
+    const produk = Object.entries(K).flatMap(([kat, k]) =>
+      k.warna.map(([wid, warna, hex]) => ({
+        id: `${kat}-${wid}`,
+        kat,
+        wid,
+        warna,
+        hex,
+        nama: k.nama,
+        foto: k.foto(wid),
+        deskripsi: k.deskripsi(warna),
+      })),
+    );
+
+    /* ========== JAVASCRIPT 02 | STATE DAN PENYIMPANAN FAVORIT ========== */
+    let kata = "",
+      kategori = "all",
+      aktif = null,
+      fotoAktif = 0,
+      fokusAwal = null;
+    let expKat = "paris",
+      expWarna = 0;
+    let favorit = new Set();
+    try {
+      favorit = new Set(JSON.parse(localStorage.getItem("naisaFavorites") || "[]"));
+    } catch {}
+
+    function simpanFavorit() {
+      try {
+        localStorage.setItem("naisaFavorites", JSON.stringify([...favorit]));
+      } catch {}
+      const c = $("#favCount");
+      c.textContent = favorit.size;
+      c.hidden = !favorit.size;
+    }
+
+    /* ========== JAVASCRIPT 03 | RENDER KARTU KATALOG, FILTER DAN PENCARIAN ========== */
+    const kartu = (p) => {
+      const f = favorit.has(p.id),
+        k = K[p.kat];
+      return `<article class="prod min-w-0 overflow-hidden border border-[#f0eae6] bg-[#faf8f6]">
+        <div class="prod-img relative h-[390px] overflow-hidden bg-[#e8d9d1]">
+          <div class="photo-stack relative z-[1] h-full w-full overflow-hidden">
+            <img class="photo-primary" src="${p.foto[0]}" alt="Model memakai ${p.nama} warna ${p.warna}, close-up" loading="lazy">
+            <img class="photo-hover" src="${p.foto[1]}" alt="" aria-hidden="true" loading="lazy">
+          </div>
+          <span class="prod-tag">${k.tag}</span>
+          <button class="heart ${f ? "is-active" : ""}" data-fav="${p.id}" aria-pressed="${f}" aria-label="${f ? "Hapus dari" : "Tambahkan ke"} favorit">${f ? "♥" : "♡"}</button>
+          <div class="prod-actions"><button data-detail="${p.id}">Quick View ↗</button><button data-shop>Belanja ↗</button></div>
+        </div>
+        <div class="prod-body px-[18px] pt-[19px] pb-[21px]">
+          <div class="micro" style="font-size:9px;color:#a1747e">${k.edit.toUpperCase()}</div>
+          <h3>${p.nama}</h3><div class="hint">${p.warna}</div>
+          <div class="prod-meta mt-[17px] flex items-center justify-between gap-3"><span class="price">Rp50.000</span><i class="dot" style="background:${p.hex}"></i></div>
+        </div>
+      </article>`;
+    };
+
+    function tampilkanKatalog() {
+      const urut = $("#sortBy").value,
+        kunci = urut === "name" ? "nama" : "warna";
+      const hasil = produk.filter(
+        (p) =>
+          (kategori === "all" || kategori === p.kat || (kategori === "fav" && favorit.has(p.id))) &&
+          `${p.nama} ${p.kat} ${p.warna} hijab segi empat`.toLowerCase().includes(kata),
+      );
+      if (urut !== "default") hasil.sort((a, b) => a[kunci].localeCompare(b[kunci]));
+
+      $("#productGrid").innerHTML = Object.entries(K)
+        .map(([kat, k]) => {
+          const daftar = hasil.filter((p) => p.kat === kat);
+          return daftar.length
+            ? `<div class="collection-divider ${kat}"><span>${k.no} / ${k.edit.toUpperCase()}</span><h3>${k.judul}</h3><p>${k.warna.length} warna pilihan · ${k.edit}</p></div>` +
+                daftar.map(kartu).join("")
+            : "";
+        })
+        .join("");
+      $("#emptyMsg").style.display = hasil.length ? "none" : "block";
+      simpanFavorit();
+    }
+
+    function setKategori(kat) {
+      kategori = kat;
+      $$(".tab").forEach((t) => t.classList.toggle("active", t.dataset.filter === kat));
+      tampilkanKatalog();
+    }
+
+    function resetCatalog() {
+      kata = "";
+      $("#siteSearch").value = "";
+      $("#sortBy").value = "default";
+      $("#searchDrop").classList.remove("show");
+      setKategori("all");
+    }
+
+    function cariProduk() {
+      kata = $("#siteSearch").value.toLowerCase().trim();
+      $("#searchDrop").classList.remove("show");
+      tampilkanKatalog();
+      $("#koleksi").scrollIntoView({ behavior: "smooth" });
+    }
+
+    /* ========== JAVASCRIPT 04 | QUICK VIEW DAN GALERI PRODUK ========== */
+    function gambarModal() {
+      const d = aktif.foto.slice(1);
+      fotoAktif = (fotoAktif + d.length) % d.length;
+      $("#modalImage").innerHTML = `
+        <div class="detail-gallery-stage relative h-[440px] overflow-hidden bg-[#e8ded9]">
+          <img class="detail-main-photo" src="${d[fotoAktif]}" alt="${aktif.nama} ${aktif.warna}, pose ${fotoAktif + 1}">
+          <span class="detail-photo-counter">${String(fotoAktif + 1).padStart(2, "0")} / ${String(d.length).padStart(2, "0")}</span>
+          <button class="detail-arrow detail-arrow-left" type="button" data-slide="-1" aria-label="Foto sebelumnya">&#8592;</button>
+          <button class="detail-arrow detail-arrow-right" type="button" data-slide="1" aria-label="Foto berikutnya">&#8594;</button>
+        </div>
+        <div class="
+            detail-gallery-bottom flex items-center justify-between gap-[14px] border-t border-[#e6d9d5]
+            bg-[#f7f1ed] px-5 py-[17px]
+          ">
+          <div class="detail-gallery-caption flex min-w-0 flex-col gap-[5px]">
+            <span class="detail-gallery-eyebrow">NAISA / PRODUCT DETAILS</span>
+            <span class="detail-gallery-label">${fotoAktif === 0 ? "Tampilan saat dikenakan" : "Sudut & detail bahan"}</span>
+          </div>
+          <div class="detail-thumbs flex shrink-0 gap-[9px]">${d
+            .map(
+              (src, i) => `
+            <button type="button" data-photo="${i}" class="${i === fotoAktif ? "active" : ""}" aria-pressed="${i === fotoAktif}" aria-label="Lihat foto detail ${i + 1}">
+              <img src="${src}" alt="Sudut ${i + 1}" loading="lazy">
+            </button>`,
+            )
+            .join("")}
+          </div>
+        </div>`;
+    }
+
+    function bukaDetail(id) {
+      const p = produk.find((x) => x.id === id);
+      if (!p) return;
+      fokusAwal = document.activeElement;
+      aktif = p;
+      fotoAktif = 0;
+      const k = K[p.kat];
+      $("#modalCat").textContent = `${k.edit.toUpperCase()} / ${k.pendek}`;
+      $("#modalTitle").textContent = `${p.nama} · ${p.warna}`;
+      $("#modalDesc").textContent = p.deskripsi;
+      $("#modalShade").textContent = `Warna: ${p.warna}`;
+      gambarModal();
+      $("#productModal").classList.add("open");
+      document.body.style.overflow = "hidden";
+      $("#modalClose").focus();
+    }
+
+    function tutupModal() {
+      const terbuka = $("#productModal").classList.contains("open");
+      $("#productModal").classList.remove("open");
+      document.body.style.overflow = "";
+      if (terbuka) fokusAwal?.focus?.();
+    }
+
+    /* ===== 5. EXPLORE THE COLORS ===== */
+    function renderExplorer() {
+      const k = K[expKat],
+        w = k.warna[expWarna];
+      const p = produk.find((x) => x.kat === expKat && x.wid === w[0]);
+      $("#colorButtons").innerHTML = k.warna
+        .map(
+          (c, i) => `
+        <button type="button" class="swatch ${i === expWarna ? "active" : ""}" data-color="${i}" title="${c[1]}" aria-pressed="${i === expWarna}" aria-label="Pilih ${c[1]} ${k.hint}">
+          <i style="background:${c[2]}"></i>
+        </button>`,
+        )
+        .join("");
+      $("#colorName").textContent = $("#colorLabel").textContent = w[1].toUpperCase();
+      $("#colorCollectionLabel").textContent = k.pendek;
+      $("#explorerHint").textContent = `${k.warna.length} pilihan warna dalam koleksi ${k.hint}.`;
+      $("#colorImage").src = p.foto[2];
+      $("#colorImage").alt = `Inspirasi ${p.nama} warna ${w[1]}`;
+      $("#explorerView").dataset.detail = p.id;
+      $$("[data-explorer]").forEach((t) => {
+        const on = t.dataset.explorer === expKat;
+        t.classList.toggle("active", on);
+        t.setAttribute("aria-pressed", on);
+      });
+    }
+
+    /* ===== 6. EVENT ===== */
+    $("#siteSearch").addEventListener("input", () => {
+      const t = $("#siteSearch").value.toLowerCase().trim();
+      const cocok = t ? produk.filter((p) => `${p.nama} ${p.warna}`.toLowerCase().includes(t)) : [];
+      $("#searchDrop").classList.toggle("show", !!t);
+      $("#searchDrop").innerHTML = cocok.length
+        ? cocok
+            .slice(0, 6)
+            .map(
+              (p) =>
+                `<button class="drop-item" data-suggest="${p.warna}"><span>${p.nama} · ${p.warna}</span><small>Rp50.000 ↗</small></button>`,
+            )
+            .join("")
+        : '<div style="font-size:12px;color:#826c72">Tidak ditemukan. Tekan Cari untuk melihat katalog.</div>';
+    });
+    $("#siteSearch").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") cariProduk();
+      if (e.key === "Escape") $("#searchDrop").classList.remove("show");
+    });
+    $("#searchBtn").onclick = cariProduk;
+    $("#searchJump").onclick = () => {
+      $("#siteSearch").scrollIntoView({ behavior: "smooth", block: "center" });
+      $("#siteSearch").focus();
+    };
+    $("#favoriteJump").onclick = () => {
+      setKategori("fav");
+      $("#koleksi").scrollIntoView({ behavior: "smooth" });
+    };
+    $$("[data-collection-filter]").forEach((a) =>
+      a.addEventListener("click", () => setKategori(a.dataset.collectionFilter)),
+    );
+    $$(".tab").forEach((t) => t.addEventListener("click", () => setKategori(t.dataset.filter)));
+    $("#sortBy").addEventListener("change", tampilkanKatalog);
+
+    document.addEventListener("click", (e) => {
+      const t = e.target,
+        dalam = (s) => t.closest(s);
+      if (dalam("[data-fav]")) {
+        const id = dalam("[data-fav]").dataset.fav;
+        favorit.has(id) ? favorit.delete(id) : favorit.add(id);
+        tampilkanKatalog();
+      }
+      if (dalam("[data-detail]")) bukaDetail(dalam("[data-detail]").dataset.detail);
+      if (dalam("[data-shop]")) window.open(TIKTOK, "_blank", "noopener,noreferrer");
+      if (dalam("[data-suggest]")) {
+        $("#siteSearch").value = dalam("[data-suggest]").dataset.suggest;
+        cariProduk();
+      }
+      if (t.id === "productModal") tutupModal();
+      if (!dalam(".search-strip")) $("#searchDrop").classList.remove("show");
+    });
+
+    $("#modalImage").addEventListener("click", (e) => {
+      const foto = e.target.closest("[data-photo]"),
+        panah = e.target.closest("[data-slide]");
+      if (foto) fotoAktif = +foto.dataset.photo;
+      if (panah) fotoAktif += +panah.dataset.slide;
+      if (foto || panah) gambarModal();
+    });
+
+    $$("[data-explorer]").forEach((t) =>
+      t.addEventListener("click", () => {
+        expKat = t.dataset.explorer;
+        expWarna = 0;
+        renderExplorer();
+      }),
+    );
+    $("#colorButtons").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-color]");
+      if (b) {
+        expWarna = +b.dataset.color;
+        renderExplorer();
+      }
+    });
+
+    $("#modalClose").onclick = tutupModal;
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") tutupModal();
+    });
+
+    /* ========== JAVASCRIPT 07 | MENU HP, TOMBOL KE ATAS DAN ANIMASI ========== */
+    const tutupMenu = () => {
+      $("#mobileNav").classList.remove("open");
+      $("#hamb").setAttribute("aria-expanded", "false");
+      $("#hamb").textContent = "☰";
+    };
+    $("#hamb").onclick = () => {
+      const buka = $("#mobileNav").classList.toggle("open");
+      $("#hamb").setAttribute("aria-expanded", buka);
+      $("#hamb").textContent = buka ? "×" : "☰";
+    };
+    $$(".mobile-nav a").forEach((a) => (a.onclick = tutupMenu));
+    $("#backtop").onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+    window.addEventListener("scroll", () => $("#backtop").classList.toggle("visible", scrollY > 600), {
+      passive: true,
+    });
+
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver(
+        (entries) =>
+          entries.forEach((en) => {
+            if (en.isIntersecting) {
+              en.target.classList.add("visible");
+              io.unobserve(en.target);
+            }
+          }),
+        { threshold: 0.08 },
+      );
+      $$(".reveal").forEach((el) => io.observe(el));
+    } else {
+      $$(".reveal").forEach((el) => el.classList.add("visible"));
+    }
+
+    renderExplorer();
+    tampilkanKatalog();
+  </script>
+</body>
+</html>
